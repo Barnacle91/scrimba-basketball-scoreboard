@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+.container {
+    display: flex;
+    height: 80vh;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+}
+
+h3 {
+    font: verdana;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 700;
+    color: #EEEEEE;
+    margin: 20px 0;
+}
+
+.score-board {
+    background-color: #080001;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 90px;
+    color: #F94F6D;
+    text-align: center;
+    padding: 10px 20px;
+    margin: 0;
+    width: 120px;
+}
+
+#home-score, #guest-score {
+    margin: 0;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.score-btn {
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 18px;
+    background-color: transparent;
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    padding: 10px 8px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+#new-game {
+    width: 400px;
+    background-color: #9AABD8;
+    color: #1B244A;
+    border: 0px;
+}
